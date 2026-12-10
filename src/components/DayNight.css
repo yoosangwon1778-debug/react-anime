@@ -1,0 +1,17 @@
+.day-night {
+  flex-direction: column;
+  background: linear-gradient(0deg, rgb(74, 197, 255) 0%, rgb(214, 209, 255) 100%);
+}
+.day-night.night {
+  background: linear-gradient(0deg, rgb(2, 0, 36) 0%, rgb(0, 212, 255) 100%);
+}
+.day-night h1 {
+  font-size: 100px;
+  color: #fff58c;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.space {
+  width: 200px;
+  height: 200px;
+}

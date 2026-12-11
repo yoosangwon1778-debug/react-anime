@@ -1,0 +1,14 @@
+.gsap-boxed ul{
+    display:flex;
+    list-style: none;
+    gap: 10px;
+}
+.gsap-boxed ul li {
+    width: 100px;
+    height: 100px;
+    background-color: #EEEEEE;
+}
+.gsap-boxed ul li:nth-child(even){
+    background-color: #FFB85C;
+}
+

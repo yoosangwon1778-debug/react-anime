@@ -1,9 +1,16 @@
 import React from 'react'
+import GsapBox from './components/GsapBox'
+import GsapScroll from './components/GsapScroll'
+import Typing from './components/Typing'
 import './App.css'
 
 const App = () => {
   return (
-    <div>App</div>
+    <>
+    <Typing/>
+      <GsapScroll />
+      <GsapBox />
+    </>
   )
 }
 
